@@ -2,9 +2,12 @@ These set of 3 utilities enable a non-technical user to generate a complete elec
 
 **Steps:**
 1. Make ChordPro -encoded songs using your text editor.
-1. Use gparsnip to create a song's chord over lyric web page (along with other misc. versions of the original file).
-1. Use scripts to combine all the song info into one large database (csv).
-1. Use gparsley to generate a table of contents of all your songs.
+
+2. Use gparsnip to create a song's chord over lyric web page (along with other misc. versions of the original file).
+
+3. Use scripts to combine all the song info into one large database (csv).
+
+4. Use gparsley to generate a table of contents of all your songs.
 
 5. If necessary, you can use gturnip to change the key of a song or make stylistic chord substitutions (like CM7 --> CMaj7).
 
