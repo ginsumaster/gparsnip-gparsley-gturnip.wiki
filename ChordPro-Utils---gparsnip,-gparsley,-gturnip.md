@@ -12,11 +12,19 @@ These set of 3 utilities enable a non-technical user to generate a complete elec
 5. If necessary, you can use gturnip to change the key of a song or make stylistic chord substitutions (like CM7 --> CMaj7).
 
 **What makes my ChordPro parser/generator different from the roughly 100 other similar projects out there?**
+
 1. Quality.  Better than commercial-grade.
+
 2. Tested.  After my extensive testplan and over 100 complicated song conversion, my program is solid!
+
 3. Features.  Some features unique to this project over others:
+
   A. Table of Contents Generator (gparsley)
+
   B. Subtitle auto-generator
+
   C. Auto-hypemation of lyric words, when necessary.
+
   D. Meta-tags geared for quality fakebook formatting:
+
      {c:}, {gc:}, {soh}/{eoh} (headings), #st-comment, {metronome:}, etc. etc.
