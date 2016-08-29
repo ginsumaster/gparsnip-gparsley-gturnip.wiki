@@ -14,7 +14,7 @@
 
 **What makes my ChordPro parser/generator different from the roughly 100 other similar projects out there?**
 
-1. Quality.  Better than commercial-grade.
+1. Quality.  Better than commercial-grade.  How do I know?  I tested them and found bugs.
 
 2. Tested.  After my extensive testplan and over 100 complicated song conversion, my program is solid!
 
