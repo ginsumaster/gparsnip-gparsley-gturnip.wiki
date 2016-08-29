@@ -1,6 +1,7 @@
 **These set of 3 utilities enable a non-technical user to generate a complete electronic (fakebook) type songbook, i.e. chords and lyrics.**
 
 **Steps:**
+
 1. Make ChordPro -encoded songs using your text editor.
 
 2. Use gparsnip to create a song's chord over lyric web page (along with other misc. versions of the original file).
